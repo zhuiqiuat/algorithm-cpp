@@ -1,0 +1,30 @@
+# ── 编译产物 ──────────────────────────────
+*.o
+*.obj
+*.out
+*.bin
+*.exe
+*.dSYM/
+a.out
+
+# ── 对拍 / 调试临时文件 ───────────────────
+*.in
+*.ans
+gen
+std
+my
+
+# ── 编辑器 / 系统 ────────────────────────
+.DS_Store
+**/.DS_Store
+.cph/
+.elycode/
+*.code-workspace.bak
+
+# ── IDE 缓存 ─────────────────────────────
+.vscode/*.log
+.idea/
+cmake-build-*/
+
+# 注意：.vscode/ 与 *.code-workspace 未忽略，
+# 便于同步 CPH 等刷题插件配置；不想入库就自行加进来。
