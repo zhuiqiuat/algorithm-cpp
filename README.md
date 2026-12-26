@@ -12,16 +12,16 @@
 
 ## 题解统计
 
-> 统计口径：`main` 分支已提交的 `.cpp` 源码，共 **48** 题。
+> 统计口径：`main` 分支已提交的 `.cpp` 源码，共 **53** 题。
 
 | 平台 | 题数 | 构成 |
 | --- | ---: | --- |
-| [洛谷](https://www.luogu.com.cn/user/1617122) | 27 | 散题 15 · 比赛题 10（Contest/）· 模板题 2（TemplateProblems/） |
+| [洛谷](https://www.luogu.com.cn/user/1617122) | 32 | 散题 20 · 比赛题 10（Contest/）· 模板题 2（TemplateProblems/） |
 | [Codeforces](https://codeforces.com/profile/zhuiqiuat) | 14 | 7 场：Round 1175 / 1422 / 2228 / 2232 / 2240 / 2241 / 2260 |
 | [牛客](https://ac.nowcoder.com/acm/contest/profile/58086946) | 5 | 周赛 Round 163（3 题）· Round 170（2 题） |
 | [AtCoder](https://atcoder.jp/users/zhuiqiuat) | 1 | ABC 330 |
 | [VJudge](https://vjudge.net/user/zhuiqiuat) | 1 | Yukicoder |
-| **合计** | **48** | |
+| **合计** | **53** | |
 
 ## 目录结构
 
