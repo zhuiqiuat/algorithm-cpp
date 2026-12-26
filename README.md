@@ -8,6 +8,7 @@
 - [AtCoder](https://atcoder.jp/users/zhuiqiuat)
 - [洛谷](https://www.luogu.com.cn/user/1617122)
 - [牛客](https://ac.nowcoder.com/acm/contest/profile/58086946)
+- [VJudge](https://vjudge.net/user/zhuiqiuat)
 
 ## 目录结构
 
@@ -16,7 +17,8 @@ algorithm/
 ├── AtCoder/       # AtCoder 比赛题目
 ├── Codeforces/    # Codeforces 比赛题目
 ├── Luogu/         # 洛谷题目
-└── Nowcoder/      # 牛客题目
+├── Nowcoder/      # 牛客题目
+└── VJudge/        # VJudge 题目（Yukicoder 等）
 ```
 
 ## 命名约定
