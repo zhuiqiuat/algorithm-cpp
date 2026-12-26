@@ -1,0 +1,72 @@
+#include <iostream>
+#include <iomanip>
+#include <cmath>
+#include <algorithm>
+#include <vector>
+#include <set>
+#include <map>
+#include <unordered_set>
+#include <unordered_map>
+#include <queue>
+#include <stack>
+using namespace std;
+
+#define fr first
+#define sc second
+#define sz(x) (x).size()
+#define all(a) (a).begin(),(a).end()
+#define srt(a) sort(all(a));
+#define MX(a) *max_element(all(a));
+#define MN(a) *min_element(all(a));
+
+using ll = long long;
+using ull = unsigned long long;
+using lll = __int128;
+using ulll = unsigned __int128;
+
+const int inf = 1e9;
+const ll linf = 1e18;
+const long long MOD = 998244353;
+
+ll ksm(ll a,ll b){
+    ll ans = 1;
+    a %= MOD;
+    while(b){
+        if(b & 1){
+            ans *= a;
+            ans %= MOD;
+        }
+        a *= a;
+        a %= MOD;
+        b >>= 1;
+    }
+    return ans;
+}
+
+void solve(){
+    ll n,m,r,c;
+    cin >> n >> m >> r >> c;
+    cout << ksm(2,n * m - (n - r + 1) * (m - c + 1)) << "\n";
+}
+
+int main(){
+
+    // freopen("1.in", "r", stdin);
+    // freopen("1.out", "w", stdout);
+
+    ios::sync_with_stdio(0);
+    cin.tie(0);
+    cout.tie(0);
+
+    int t = 1;
+    cin >> t;
+
+    while(t--){
+        solve();
+    }
+
+    // fclose(stdin);
+    // fclose(stdout);
+
+    return 0;
+}
